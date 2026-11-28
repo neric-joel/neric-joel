@@ -1,14 +1,14 @@
-<!-- Neric Joel · GitHub profile README · last reviewed 2026-09-16 -->
+<!-- Neric Joel · GitHub profile README · last reviewed 2026-11-25 -->
 
 <h1 align="center">Neric Joel</h1>
 
 <p align="center">
   <strong>AI/ML engineer · M.S. Computer Science at Arizona State University, graduating May 2027</strong><br/>
-  I build RAG pipelines, LLM agents, and computer-vision models, plus the APIs and UIs around them, and I test what I ship.
+  I build RAG pipelines, LLM agents, and data-heavy ML tools, plus the APIs and UIs around them. I test what I ship.
 </p>
 
 <p align="center">
-  Open to <strong>Summer 2027 AI/ML and software engineering internships</strong> (May – Aug 2027 · on-site, hybrid, or remote · Tempe, AZ, willing to relocate)
+  Currently looking for <strong>Spring 2027 AI/ML and software engineering internships</strong> (Jan – May 2027 · on-site, hybrid, or remote · Tempe, AZ, willing to relocate)
 </p>
 
 <p align="center">
@@ -20,33 +20,32 @@
 
 ## Now
 
-- **Building** the Resource Chatbot at ASU: leading a 4-person team on a RAG system that answers faculty questions with a link to the source document (May 2026 – present).
-- **Shipped** [AgentRoom v1.6](https://github.com/neric-joel/Whatsapp-Agents/releases/latest), a local multi-agent chat room for Claude Code, Codex, and Gemini CLIs (Jul 2026).
-- **Studying** for the M.S.: machine learning, deep learning, distributed systems, and advanced algorithms. B.Tech. in Electrical & Electronics Engineering (Amrita Vishwa Vidyapeetham, 2025, First Class, Merit Scholarship), where I worked on signal processing and numerical optimization for solar PV systems.
+- **Won** the Phoenix round of the NASA Space Apps Challenge 2026 with [StrainWatch](https://www.spaceappschallenge.org/2026/find-a-team/strainwatch/), a solo project: one of two Phoenix winners out of 58 entries, now in global judging (Nov 2026).
+- **Researching** robot learning in the LENS Lab at ASU: how a simulated robot arm can move so its motors stay cool (Sep 2026 – Present). So far, three movement rules for the scripted demonstrator raised pick-and-place success with a 50 g cube from 71–88% to 100% and ran the gripper 14–16 °C cooler.
+- **Studying** for the M.S. at ASU: Statistical Machine Learning, Operationalizing Deep Learning, and Probabilistic Reasoning and Learning.
 
 ## Experience
 
 | When | Role | Highlights |
 |:--|:--|:--|
-| May 2026 – Present | **Lead Developer**, Resource Chatbot · Arizona State University | Designed the docx/xlsx ingestion and hybrid-retrieval pipeline with cached embeddings. 23-question eval set: 23/23 correct retrievals, every answer grounded in a cited source, enforced by a pytest regression gate. Streamlit UI with out-of-scope guardrails. |
+| Sep 2026 – Present | **Graduate Researcher**, LENS Lab (Prof. Ransalu Senanayake) · Arizona State University | Simulated low-cost SO-101 robot arm (MuJoCo, LeRobot): getting it to adapt its motion to motor temperature, current, and voltage so it does not overheat. Ran ACT, BC, and Diffusion policy baselines on ASU's Sol supercomputer. Three movement rules in the scripted demonstrator (which the policies learn from) raised pick-and-place success with a 50 g cube from 71–88% to 100% and ran the gripper 14–16 °C cooler. |
+| Aug 2026 – Present | **Teaching Assistant**, FSE 100: Introduction to Engineering · Arizona State University | Sole TA for a 40-student first-year engineering section, grading design reports and team projects against Canvas rubrics. |
+| May – Sep 2026 | **Lead Developer**, Resource Chatbot · Arizona State University | Led engineering on a 4-person team building a RAG assistant over a 141-link ASU faculty-resource catalog, deployed on Vercel with FastAPI and Supabase. Built a 54-case eval harness that checks each cited link (0 link hallucinations for all 3 retrieval strategies on the accuracy suite) and 185 pytest tests that gate every change. |
 | May – Jul 2026 | **Teaching Assistant**, W. P. Carey School of Business · Arizona State University | Supported 106 graduate students building AI agents on n8n. Debugged tool-calling routines and REST integrations, reviewed student code, and wrote the reference solutions and debugging guides the cohort validated against. |
-| Jan 2024 – May 2025 | **Research Assistant**, PV Systems Lab · Amrita Vishwa Vidyapeetham | Built predictive models over 100k+ telemetry records (18% lower degradation-forecast error vs. baseline), automated ETL with validation checks (40% less manual prep), and fit single-diode PV models with least-squares and particle-swarm optimization. |
+| Jan 2024 – May 2025 | **Research Assistant**, PV Systems Lab · Amrita Vishwa Vidyapeetham | Built predictive models over 100k+ telemetry records that raised degradation-forecast accuracy 18% over the baseline, automated ETL with validation checks (40% less manual prep), and fit single-diode PV models with least-squares and particle-swarm optimization. |
 
-Education: **M.S. Computer Science**, Arizona State University, Aug 2025 – May 2027 (expected) · **B.Tech. Electrical & Electronics Engineering**, Amrita Vishwa Vidyapeetham, Sep 2021 – May 2025.
+Education: **M.S. Computer Science**, Arizona State University, Aug 2025 – May 2027 · **B.Tech. Electrical & Electronics Engineering**, Amrita Vishwa Vidyapeetham, Sep 2021 – May 2025 (First Class, Merit Scholarship).
 
 ## Projects
 
-Ordered by what I would show a hiring manager first. Every repo has its own README.
+The ones I would show a hiring manager first. Each repo has its own README. The rest are on my [repositories tab](https://github.com/neric-joel?tab=repositories).
 
 | Project | What it does | What it shows | Stack · Links |
 |:--|:--|:--|:--|
-| **AgentRoom** | Local chat room that puts your installed agent CLIs (Claude Code, Codex, Gemini) into one conversation. `/discuss` splits a task across agents on a shared blackboard and converges on one attributed answer. | Shipped software: 6 tagged releases through v1.6.0, CI on every push, MIT licence, demo GIF in the README. | TypeScript · Node.js<br/>[Repo](https://github.com/neric-joel/Whatsapp-Agents) · [Releases](https://github.com/neric-joel/Whatsapp-Agents/releases) |
-| **Path Forward** | College-readiness planner for foster youth aging out of care. Six questions in, a personalized funding match, school list, and semester roadmap out. HackASU 2026 team project. | LLM product work: structured Claude API outputs turned into a PDF plan a caseworker can use. Live and deployed. | React 18 · TypeScript · Claude API · Tailwind CSS<br/>[Live](https://pathforward-az.vercel.app) · [Video](https://www.youtube.com/watch?v=9Z9AgUIAbHk) · [Repo](https://github.com/neric-joel/path-forward) |
-| **CareBase** | Open-source case-management platform with AI assistance for food banks and social-services nonprofits, built for ICM Food & Clothing Bank at WiCS × Opportunity Hack 2026. | Full-stack with auth, a Postgres schema, an audit trail, and agentic workflows for intake and routing. Live with a demo login. | Next.js 14 · Supabase · Claude API<br/>[Live](https://carebase-murex.vercel.app) · [Video](https://www.youtube.com/watch?v=YtwZh96U1F8) · [Repo](https://github.com/neric-joel/CareBase) |
-| **Workflow Analyst** | n8n agent that lets an instructor ask plain-English questions about 700+ student workflow submissions and get cited, grounded answers. | Used in production as the TA tool for a 106-student ASU course; the repo is the sanitized architecture. | n8n · LLM tool-calling · Google Sheets<br/>[Repo](https://github.com/neric-joel/workflow-analyst) |
-| **NotaryGuard** | Identity-verification pipeline for remote online notarization. Runs uploaded IDs through four progressive verification levels, from OCR and name matching to notary-commission validity. VillageHacks 2026. | Applied CV/OCR with a Python backend and a typed React frontend, open-source dependencies only. | Python · FastAPI · PaddleOCR · React<br/>[Repo](https://github.com/neric-joel/Village-Hacks) |
-| **Hand Gesture Recognition** | Real-time two-hand tracking, finger counting, and A–Z ASL fingerspelling from a webcam using landmark geometry. | Computer-vision fundamentals without a trained model: landmark math, both hands at once, live UI. | Python · OpenCV · MediaPipe<br/>[Repo](https://github.com/neric-joel/hand-gesture-recognition) |
-| **Hybrid Movie Recommender** | Combines collaborative filtering, content-based filtering, and Neural Collaborative Filtering (NeuMF) into one ranked recommender. Graduate course project, ASU. | Classical and deep recommender methods evaluated side by side on accuracy and ranking metrics. | Python · PyTorch · pandas<br/>[Repo](https://github.com/neric-joel/movie-recommender-system) |
+| **StrainWatch**<br/>NASA Space Apps 2026<br/>Phoenix winner | Tells a field crew where to inspect first: ranks every 300 m of a road, rail line, pipeline, or canal by how unevenly the ground beneath it is sinking, using NASA OPERA DISP-S1 and NISAR radar. Solo build. | Geospatial data work, checked against ground truth: radar vs. 38 survey benchmarks at Willcox, AZ (rank correlation 0.85) and vs. GPS stations in Mexico City (r = 0.98). Reports its misses too: the forward fissure test did not beat a simple baseline. | JavaScript · Python · MapLibre GL · D3<br/>[Repo](https://github.com/neric-joel/strainwatch) · [Space Apps page](https://www.spaceappschallenge.org/2026/find-a-team/strainwatch/) |
+| **AgentRoom** | Local chat room that puts your installed agent CLIs (Claude Code, Codex, Gemini) into one conversation. `/discuss` splits a task across agents on a shared blackboard and converges on one attributed answer. | Shipped software: 8 tagged releases through v1.6.0, CI on pushes to main and on pull requests, MIT license, demo GIF in the README. | TypeScript · Node.js<br/>[Repo](https://github.com/neric-joel/Whatsapp-Agents) · [Releases](https://github.com/neric-joel/Whatsapp-Agents/releases) |
+| **Path Forward** | College-readiness planner for foster youth aging out of care. Six questions in, a personalized funding match, school list, and semester roadmap out. HackASU 2026 team project. | LLM product work: structured Claude API outputs turned into a PDF plan a caseworker can use. | React 18 · TypeScript · Claude API · Tailwind CSS<br/>[Live](https://pathforward-az.vercel.app) · [Video](https://www.youtube.com/watch?v=9Z9AgUIAbHk) · [Repo](https://github.com/neric-joel/path-forward) |
+| **CareBase** | Case-management platform with AI assistance for food banks and social-services nonprofits, built for ICM Food & Clothing Bank at WiCS × Opportunity Hack 2026. | Full-stack with auth, a Postgres schema, an audit trail, and intake through the Claude API: a photo of a paper form becomes an editable draft record, and dictated notes become structured case notes. Live with a demo login. | Next.js 14 · Supabase · Claude API<br/>[Live](https://carebase-murex.vercel.app) · [Video](https://www.youtube.com/watch?v=YtwZh96U1F8) · [Repo](https://github.com/neric-joel/CareBase) |
 
 ## Publications
 
@@ -98,8 +97,8 @@ Co-author of two peer-reviewed IEEE conference papers (2025).
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://denvercoder1-github-readme-stats.vercel.app/api?username=neric-joel&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" />
-  <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=neric-joel&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="Neric Joel's GitHub stats" height="170" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=neric-joel&show_icons=true&theme=github_dark&hide_border=true&hide=stars&rank_icon=github" />
+  <img src="https://github-readme-stats.vercel.app/api?username=neric-joel&show_icons=true&hide_border=true&hide=stars&rank_icon=github" alt="Neric Joel's GitHub stats" height="170" />
 </picture>
 </p>
 
@@ -110,5 +109,5 @@ Co-author of two peer-reviewed IEEE conference papers (2025).
 ---
 
 <p align="center">
-  Open to <strong>Summer 2027 AI/ML and software engineering internships</strong>. If you work on retrieval, agents, or applied ML, email me: <a href="mailto:nericjoel07@gmail.com">nericjoel07@gmail.com</a>
+  Hiring <strong>Spring 2027</strong> AI/ML or software engineering interns? If you work on retrieval, agents, robot learning, or applied ML, email me: <a href="mailto:nericjoel07@gmail.com">nericjoel07@gmail.com</a>
 </p>
